@@ -1,0 +1,48 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《養庵先生後藤君墓誌銘》附行狀、遺教（千葉大學附屬圖書館亥鼻分館，國書 300055073） / Yōan sensei Gotō-kun boshimei — Epitaph, Biography and Teachings of the Japanese Physician Gotō Konzan",
+  "doi": "10.5281/zenodo.25419609",
+  "version": "0.1.0",
+  "date-released": "2026-12-19",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "漢方醫學",
+    "Kampo medicine",
+    "東亞醫學",
+    "East Asian medicine",
+    "江戶時代",
+    "Edo period",
+    "醫家傳記",
+    "Medical biography",
+    "醫學教育",
+    "Medical education",
+    "醫學思想史",
+    "History of medical thought",
+    "師承",
+    "Medical lineages",
+    "墓誌銘",
+    "Epitaphs",
+    "漢文",
+    "Kanbun",
+    "訓點",
+    "Japanese reading marks",
+    "後藤艮山",
+    "Gotō Konzan",
+    "香川修德",
+    "Kagawa Shūtoku"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055073-goto-konzan-epitaph",
+  "license": "CC-BY-4.0"
+}
