@@ -1,0 +1,25 @@
+{
+  "version": "0.2.1",
+  "units": 455,
+  "edited_codepoints": 1,
+  "uncertainty_entries": 55,
+  "checks": [
+    "Previous archive SHA-256 and declared edits",
+    "Complete primary JSON / TXT / TEI unit order and text",
+    "TEI XML well-formedness and unique identifiers",
+    "CFF parsing, authors, version and release URL",
+    "Unchanged license text",
+    "No undeclared changes to transcription units",
+    "TSV correspondence and changed PDF text readback"
+  ],
+  "scope": "File consistency only. No formal CFF or TEI schema certification, human double collation or measured accuracy.",
+  "format_sha256": {
+    "book.json": "a288c17ac4c8f07cea6c89fe48d0ecead0c66dd0dde56e90f4c756a65bba428e",
+    "book.tei.xml": "c4350d5d953982257192ac030a9a1151365583e5b8a865145a679ad34b810d90",
+    "columns.tsv": "4aaeb1518cb34bb792b8b5f81a6cab59dc799fb8e68343a3b0f78ce1790b96df",
+    "columns.txt": "c4b5a08de85a8655978b6d0c8fb22e715f41d48731bea5ce7f6a6e974fd64b1a",
+    "reading.pdf": "1040e918f4ab8433320998781cf2ed7eae46460a7f4cced8c2fbb637eabeae80",
+    "reading.txt": "fcefa0c0d824e1d5e3ae016c12a5cf79d01e13bd024ed63c4ac0bb9db31fe849",
+    "errata.json": "8a8eb6afe9c58868d973f2837c15a78570ab12c10ff7d17ee58a774ab2c0efc3"
+  }
+}

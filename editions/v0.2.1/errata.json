@@ -1,0 +1,31 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25420257",
+  "base_archive_sha256": "9ec5effd7daab6ed42fb22412491e7a479643adc4f51c628bc830d4bf68d90e0",
+  "concept_doi": "10.5281/zenodo.25419608",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted non-blind AI image review of listed positions. No human or expert verification.",
+  "position_convention": "Zero-based Unicode codepoint spans in the complete marked JSON unit. End excluded. Bounding boxes are approximate [left,top,right,bottom] on the cited image at the indicated resolution.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 14,
+      "unit": "014R04",
+      "start": 65,
+      "end": 66,
+      "before": "效",
+      "after": "敵",
+      "decision": "暫改，留疑",
+      "reason": "「成」下「故」上，左下見框內短筆，右側為攵，暫讀「敵」。左上筆畫未能完全分清，保留疑讀符號及前讀。",
+      "source_image_sha256": "5934604f4ea201561b39a04f419fdafd3c8a866bff32fac45fe4c2145fedfbd1",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055073/v4/CBUL/CBUL-10694/CBUL-10694-00013.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3164,
+        2610,
+        3327,
+        2740
+      ]
+    }
+  ]
+}
