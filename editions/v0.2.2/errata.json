@@ -1,0 +1,72 @@
+{
+  "base_version": "0.2.1",
+  "version": "0.2.2",
+  "base_version_doi": "10.5281/zenodo.25691539",
+  "concept_doi": "10.5281/zenodo.25419608",
+  "base_archive_sha256": "8273b0d884f0760c559bd0857eea77dcf2562feca6a3a02b905f22b852c6afea",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 13,
+      "unit": "013L01",
+      "start": 44,
+      "end": 45,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "上部有短點及長撇，三處筆法相同，未見爪頭。按原字作為，保留前版其餘讀法。",
+      "source_image_sha256": "ccc90ac93d52d8b3b296d4d8d05bd1a5909f8b5ed165793e2da4d7cd079609cb",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055073/v4/CBUL/CBUL-10694/CBUL-10694-00012.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1953,
+        1141,
+        2127,
+        2858
+      ],
+      "bbox_image_sha256": "ccc90ac93d52d8b3b296d4d8d05bd1a5909f8b5ed165793e2da4d7cd079609cb"
+    },
+    {
+      "id": "C002",
+      "frame": 14,
+      "unit": "014R04",
+      "start": 28,
+      "end": 29,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "上部有短點及長撇，三處筆法相同，未見爪頭。按原字作為，保留前版其餘讀法。",
+      "source_image_sha256": "5934604f4ea201561b39a04f419fdafd3c8a866bff32fac45fe4c2145fedfbd1",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055073/v4/CBUL/CBUL-10694/CBUL-10694-00013.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3164,
+        1141,
+        3327,
+        2858
+      ],
+      "bbox_image_sha256": "5934604f4ea201561b39a04f419fdafd3c8a866bff32fac45fe4c2145fedfbd1"
+    },
+    {
+      "id": "C003",
+      "frame": 12,
+      "unit": "012R05",
+      "start": 30,
+      "end": 31,
+      "before": "爲",
+      "after": "為",
+      "decision": "採用",
+      "reason": "上部有短點及長撇，三處筆法相同，未見爪頭。按原字作為，保留前版其餘讀法。",
+      "source_image_sha256": "c05330c2908e03048fa690b1f2c420f5dffc9f8de4c97f414b09cb4ff19382ca",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055073/v4/CBUL/CBUL-10694/CBUL-10694-00011.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3013,
+        1141,
+        3175,
+        2858
+      ],
+      "bbox_image_sha256": "c05330c2908e03048fa690b1f2c420f5dffc9f8de4c97f414b09cb4ff19382ca"
+    }
+  ]
+}
